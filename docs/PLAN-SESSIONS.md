@@ -11,16 +11,16 @@
 
 | Module | Presentation Gamma |
 |--------|-------------------|
-| Module 1 : C# et .NET 8 | https://gamma.app/docs/w7d2ief6yg57yqz |
-| Module 2 : POO et Collections | https://gamma.app/docs/njzyqttgy8332qm |
-| Module 3 : Introduction a Blazor | https://gamma.app/docs/59houc6kssgqtir |
-| Module 4 : Composants Avances | https://gamma.app/docs/26w3ntvjisfl4uc |
-| Module 5 : Formulaires et Validation | https://gamma.app/docs/dz4xvdefm1zq7mh |
-| Module 6 : Injection de Dependances | https://gamma.app/docs/jl4bajipmwpfkxj |
-| Module 7 : EF Core et SQLite | https://gamma.app/docs/6d7ieahxqjuj372 |
-| Module 8 : API REST | https://gamma.app/docs/ft7vvz77vw8exva |
-| Module 9 : Authentification | https://gamma.app/docs/i5wueq7mnypjmh2 |
-| Module 10 : PWA et Deploiement | https://gamma.app/docs/yn1zt59uvw1r3gw |
+| Module 1 : C# et .NET 8 | https://gamma.app/docs/7dkhp2j5qeifw3a |
+| Module 2 : POO et Collections | https://gamma.app/docs/i42bc37is2mlnxz |
+| Module 3 : Introduction a Blazor | https://gamma.app/docs/my0qab7whlnhs6d |
+| Module 4 : Composants Avances | https://gamma.app/docs/me7m4qfdqmam615 |
+| Module 5 : Formulaires et Validation | https://gamma.app/docs/7p969mcw423h646 |
+| Module 6 : Injection de Dependances | https://gamma.app/docs/6h5mm6zcn7c9qer |
+| Module 7 : EF Core et SQLite | https://gamma.app/docs/w9mz8yiw4lfi056 |
+| Module 8 : API REST | https://gamma.app/docs/dmuxlysu2ci6mq5 |
+| Module 9 : Authentification | https://gamma.app/docs/4yqo4p5q77w46od |
+| Module 10 : PWA et Deploiement | https://gamma.app/docs/ss7rp3no7c4kdmm |
 
 ---
 
